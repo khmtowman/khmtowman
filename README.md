@@ -1,4 +1,4 @@
-# Hi, I'm Towfikur
+# Hi, I'm Towfikur Rahman
 
 Electrical engineer (BSc EEE) with an MBA and about five years of operations experience, now training to become an AI engineer.
 
