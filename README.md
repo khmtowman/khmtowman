@@ -13,4 +13,4 @@ Electrical engineer (BSc EEE) with an MBA and five years in sales operations: or
 
 **Aiming for:** AI automation and LLM applications.
 
-I learn with AI help and say so in each project. I'm building in public: what I make, what I get wrong, and what I learn.
+I learn and build with AI help. I'm building in public: what I make, what I get wrong, and what I learn.
