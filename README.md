@@ -1,11 +1,16 @@
 # Hi, I'm Towfikur Rahman
 
-Electrical engineer (BSc EEE) with an MBA and about five years of operations experience, now training to become an AI engineer.
+Electrical engineer (BSc EEE) with an MBA and five years in sales operations: orders, payments, quotations and invoices, mostly by hand. Now I'm training to become an AI engineer, so I can automate that kind of work.
 
-**Learning now:** Python fundamentals (data structures, loops, functions), Git and GitHub, through the Ostad AI & ML Engineering Bootcamp.
+**Built so far**
+- [p1-order-tracker](https://github.com/khmtowman/p1-order-tracker): a command-line order tracker in Python, with tests. Built step by step with Claude's help.
+- [fastapi-basics](https://github.com/khmtowman/fastapi-basics): my first API, with endpoints to add, read and delete orders.
+- [ostad-ai-ml-batch13](https://github.com/khmtowman/ostad-ai-ml-batch13): my Python and SQL practice notebooks.
 
-**Next:** functions, modules and OOP in Python, then my first small project.
+**Working on now:** a salon assistant in code (FastAPI + an LLM), a rebuild of my [first version](https://github.com/khmtowman/persona-ai-concierge).
 
-**Aiming for:** AI automation, machine learning and LLM applications.
+**Learning:** Python, SQL, FastAPI, LLM APIs and n8n, alongside the Ostad AI & ML Engineering Bootcamp.
 
-My practice notebooks are in [ostad-ai-ml-batch13](https://github.com/khmtowman/ostad-ai-ml-batch13). I'm building in public: what I make, what I get wrong, and what I learn.
+**Aiming for:** AI automation and LLM applications.
+
+I learn with AI help and say so in each project. I'm building in public: what I make, what I get wrong, and what I learn.
